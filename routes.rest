@@ -1,0 +1,24 @@
+### Basic Payment
+POST http://localhost:5000/api/payments
+Content-Type: application/json
+
+{
+  "amount": 5000,
+  "currency": "usd"
+}
+### Stripe Checkout Subscription
+POST http://localhost:5000/api/subscriptions/checkout
+Content-Type: application/json
+
+{
+  "priceId": "price_1TRlrdKBQDCd2YUv4ezhbY3D"
+}
+### Subscription (Premium)
+POST http://localhost:5000/api/subscriptions/checkout
+Content-Type: application/json
+
+{
+  "priceId": "price_1TRlrdKBQDCd2YUv4ezhbY3D"
+}
+### Analytics
+GET http://localhost:5000/api/analytics
