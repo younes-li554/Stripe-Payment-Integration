@@ -1,4 +1,4 @@
-# Stripe Integration (Full Phase 3)
+# Stripe Integration
 
 ## Setup
 npm install
